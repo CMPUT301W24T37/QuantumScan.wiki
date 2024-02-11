@@ -23,19 +23,13 @@ Below are the diagrams and storyboard sequences for the application's user inter
 
 ### Main Interface
 
-![Main Interface](/path/to/main_interface_mockup.png)
-
 *Description of main interface elements and their relevance to user requirements.*
 
 ### Major Dialogs
 
-![Dialog](/path/to/dialog_mockup.png)
-
 *Description of dialog elements and their relevance to user requirements.*
 
 ### Storyboard Sequences
-
-![Storyboard Sequence](/path/to/storyboard_sequence.png)
 
 *Sequence of UI state transitions, referencing relevant requirements and showing how all requirements are covered.*
 
