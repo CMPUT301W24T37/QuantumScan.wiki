@@ -1,0 +1,61 @@
+Welcome to the QuantumScan wiki!
+# Project Part Deliverables
+
+This document outlines the required components for this part of the project, including product backlog, user interface mockups and storyboard sequences, object-oriented analysis.
+
+## Product Backlog
+
+The product backlog consists of initial partial user stories formed into a list of the product's requirements. Each user story is estimated in story points and has an associated risk level.
+
+### User Stories
+
+| ID | User Story | Story Points | Risk Level | Release |
+|----|------------|--------------|------------|---------|
+| 1  | As a ..., I want ..., so that ... | 8 | Medium | Half-way |
+| 2  | As a ..., I need ..., so that ... | 5 | Low | Half-way |
+| 3  | As a ..., I can ..., so that ... | 13 | High | - |
+
+> **Note:** This backlog will evolve and should be updated throughout the project. Stories marked for the half-way checkpoint are noted in the Release column.
+
+## User Interface Mockups and Storyboard Sequences
+
+Below are the diagrams and storyboard sequences for the application's user interface, showing the layout of main interfaces and major dialogs, with transitions between different UI states.
+
+### Main Interface
+
+![Main Interface](/path/to/main_interface_mockup.png)
+
+*Description of main interface elements and their relevance to user requirements.*
+
+### Major Dialogs
+
+![Dialog](/path/to/dialog_mockup.png)
+
+*Description of dialog elements and their relevance to user requirements.*
+
+### Storyboard Sequences
+
+![Storyboard Sequence](/path/to/storyboard_sequence.png)
+
+*Sequence of UI state transitions, referencing relevant requirements and showing how all requirements are covered.*
+
+## Object-Oriented Analysis
+
+### CRC Cards
+
+| Class | Responsibilities | Collaborators |
+|-------|------------------|---------------|
+| ExampleClass | - Handle user input<br>- Display user interface | HelperClass |
+| HelperClass | - Assist with processing | ExampleClass |
+
+*Initial object-oriented analysis focusing on key anticipated classes, their responsibilities, and collaborators.*
+
+## Tool Use
+
+- **GitHub**: All team members are required to use GitHub regularly for:
+  - Sharing files related to project deliverables.
+  - Effectively tracking issues.
+  - Managing tasks.
+
+*Ensure consistent and regular use of GitHub to facilitate project management and collaboration.*
+
