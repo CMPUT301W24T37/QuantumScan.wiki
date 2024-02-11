@@ -20,7 +20,7 @@ The product backlog consists of initial partial user stories formed into a list 
 
 > **Note:** This backlog will evolve and should be updated throughout the project. Stories marked for the half-way checkpoint are noted in the Release column.
 
-## User Interface Mockups and Storyboard Sequences
+## [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W24T37/QuantumScan/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 
 Below are the diagrams and storyboard sequences for the application's user interface, showing the layout of main interfaces and major dialogs, with transitions between different UI states.
 
@@ -36,7 +36,7 @@ Below are the diagrams and storyboard sequences for the application's user inter
 
 *Sequence of UI state transitions, referencing relevant requirements and showing how all requirements are covered.*
 
-## Object-Oriented Analysis
+## [Object-Oriented Analysis](https://github.com/CMPUT301W24T37/QuantumScan/wiki/Object%E2%80%90Oriented-Analysis)
 
 ### CRC Cards
 
