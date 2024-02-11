@@ -4,6 +4,7 @@ Welcome to the QuantumScan wiki!
 This document outlines the required components for this part of the project, including product backlog, user interface mockups and storyboard sequences, object-oriented analysis.
 
 ## Product Backlog
+[## Product Backlog](https://github.com/CMPUT301W24T37/QuantumScan/wiki/Product-Backlog)
 
 The product backlog consists of initial partial user stories formed into a list of the product's requirements. Each user story is estimated in story points and has an associated risk level.
 
