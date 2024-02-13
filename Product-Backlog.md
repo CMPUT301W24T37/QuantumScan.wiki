@@ -1,7 +1,7 @@
 [**Product Backlog List**](https://github.com/orgs/CMPUT301W24T37/projects/1)  
 <!--![vanilla](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/images/vanilla.png)-->  
 
-[123](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/images/vanilla.png)
+![123](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/images/vanilla.png)
 
 ## Organizer (US stands for User Story…)  
 US 01.01.01 As an organizer, I want to create a new event and generate a unique QR code for attendee check-ins.  
