@@ -1,3 +1,1 @@
-testing
-<img src=".res/images/vanilla.png" alt="lasagna">
-end
+![](res/images/vanilla.png)
