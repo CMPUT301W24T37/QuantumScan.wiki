@@ -28,9 +28,9 @@ US 03.01.01 As a user, I want to upload a profile picture for a more personalize
 US 03.01.02 As a user, I want to remove profile pictures if need be.  
 US 03.01.03 As a user, I want to update information such as name, homepage, and contact information on my profile.  
 US 03.02.01 As a user, I want the option to enable or disable geolocation tracking for event verification.  
-US 02.03.01 As a user, I want to be able to sign up an account.  
-US 02.03.02 As a user, I want to be able to login in an account.  
-US 02.03.03 As a user, I want to be able to find my password back if I forget my password of the account.  
+US 03.03.01 As a user, I want to be able to sign up an account.  
+US 03.03.02 As a user, I want to be able to login in an account.  
+US 03.03.03 As a user, I want to be able to find my password back if I forget my password of the account.  
   
 ## Administrator  
 US 04.01.01 As an administrator, I want to be able to remove events.  
