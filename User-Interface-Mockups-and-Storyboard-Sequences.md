@@ -1,1 +1,1 @@
-![]()
+![](res/interface_mockups/attendee/attendee_1)
