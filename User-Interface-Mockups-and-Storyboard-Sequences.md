@@ -1,1 +1,1 @@
-![](res/images/vanilla.png)
+![123](res/images/vanilla.png)
