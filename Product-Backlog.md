@@ -1,4 +1,4 @@
-[**Product Backlog List**](https://github.com/orgs/CMPUT301W24T37/projects/1)  
+[# Product Backlog List](https://github.com/orgs/CMPUT301W24T37/projects/1)  
 <!--![vanilla](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/images/vanilla.png)-->  
 
 ![123](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/images/vanilla.png)
