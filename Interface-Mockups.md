@@ -8,7 +8,7 @@
 ## Organizer 
 ![Organizer interface mockup](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/mockups/Organizer%20Mockup.PNG)
 
-[## User  ](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/mockups/User%20Mockup.PNG)
+## [User  ](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/mockups/User%20Mockup.PNG)
 ![User interface mockup](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/mockups/User%20Mockup.PNG)
 
 
