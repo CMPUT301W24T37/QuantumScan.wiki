@@ -1,5 +1,5 @@
 # User Interface Mockups
-
+> click the links for original png files
 ***
 
 ## Administrator  
