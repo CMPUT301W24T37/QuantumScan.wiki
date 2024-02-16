@@ -13,3 +13,4 @@
 | Event | - 1. Keep track of new announcement and other updated information <br>- 2. Keep track of evet information (text, visual) <br>- 3. Keep track of Attendees who joined this Event <br>- 4. Keep track of who Organized this event <br>- 5. Keep track of Code that belong to this event | 1. CodeGenerator <br>2. Organizer <br>3. Attendee <br>4. Code_Scanner | 
 | CodeManager | - 1. generate new code(QR / Bar code) <br>- 2. update code status when user activate the code <br>- 3. recycle and reuse code <br>- 4. Keep track of all existing Code  | 1. Code <br>2. Organizer | 
 | Code | - 1. Keep track whether the current Code can be recycled and reused <br>- 2. Store Code information (image) <br>- 3. Keep track of which event does this Code belong to <br> | 1. Event <br>2. Attendees <br>3. CodeManager <br> |
+| Map | - 1. Obtain location, and Attendee's information <br>- 2. Display given location <br>| 1. Organizer|
