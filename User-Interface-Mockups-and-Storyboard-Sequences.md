@@ -1,1 +1,1 @@
-!(Organizer Mockup)[res/mockups/Organizer Mockup.PNG]
+N/A
