@@ -1,9 +1,10 @@
 # [Product Backlog List](https://github.com/orgs/CMPUT301W24T37/projects/1)  
+> _(US stands for User Story…)_
 <!--![vanilla](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/images/vanilla.png)-->  
 
 <!--![123](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/images/vanilla.png)-->    
 
-## Organizer (US stands for User Story…)  
+## Organizer  
 US 01.01.01 As an organizer, I want to create a new event and generate a unique QR code for attendee check-ins.  
 US 01.01.02 As an organizer, I want the option to reuse an existing QR code for attendee check-ins.  
 US 01.01.03 As an organizer, I want to be able to edit the description of the event.  
