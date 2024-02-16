@@ -1,5 +1,5 @@
 # Interface Mockups
-click the links for original png files
+> click the links for original png files
 ***
 
 ## [Administrator](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/mockups/Administrator%20Mockup.PNG)
