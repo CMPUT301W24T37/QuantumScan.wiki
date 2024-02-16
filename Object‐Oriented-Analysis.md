@@ -7,3 +7,4 @@
 | Authentication | - 1.Identify whether the user is an attendee or an organizer | 1. Attendees <br>2. Organizers <br>3. Administrator <br>4. FireBaseInit |
 | Organizers | - 1. Add or remove organizers <br>- 2. Get Organizer | 1. Organizer <br>2. Administrator <br>3. EventAndOrganizer |
 | Attendees | - 1. Add or remove attendees <br>- 2. Get Attendee | 1. Attendee <br>2. Administrator |
+| EventsAndOrganizer | - 1. Keep track of which Organizer has what event(s) <br>-2. remove events - get Event | 1. Event <br>2. Organizer |
