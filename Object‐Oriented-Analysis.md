@@ -2,5 +2,5 @@
 
 | Class | Responsibilities | Collaborators |
 |-------|------------------|---------------|
-| FireBaseConnection | - Retrive data from firebase for authenticated user <br>- Update data to FireBase | 1. Organizers <br>2. Attendees. <br>3.EventsAndOrganizer <br>4. Authentication |
+| FireBaseConnection | - 1.Retrive data from firebase for authenticated user <br>- 2.Update data to FireBase | 1. Organizers <br>2. Attendees. <br>3.EventsAndOrganizer <br>4. Authentication |
 | HelperClass | - Assist with processing | ExampleClass |
