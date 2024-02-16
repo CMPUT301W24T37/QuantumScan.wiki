@@ -1,1 +1,1 @@
-(Organizer)[https://github.com/CMPUT301W24T37/QuantumScan/blob/58e11322736029e56ba7b216a76310ae5ce569f1/res/mockups/Organizer%20Mockup.PNG]
+[Organizer](https://github.com/CMPUT301W24T37/QuantumScan/blob/58e11322736029e56ba7b216a76310ae5ce569f1/res/mockups/Organizer%20Mockup.PNG)
