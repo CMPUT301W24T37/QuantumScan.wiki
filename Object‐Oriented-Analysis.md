@@ -8,3 +8,4 @@
 | Organizers | - 1. Add or remove organizers <br>- 2. Get Organizer | 1. Organizer <br>2. Administrator <br>3. EventAndOrganizer |
 | Attendees | - 1. Add or remove attendees <br>- 2. Get Attendee | 1. Attendee <br>2. Administrator |
 | EventsAndOrganizer | - 1. Keep track of which Organizer has what event(s) <br>- 2. remove events - get Event | 1. Event <br>2. Organizer |
+| Organizer | -1. Store personal information for the current organizer <br>-2. Store Events information created by current organizer <br>-3. Store Code generated for the Event <br>-4. Share Code Through Announcement <br>-5. Update Event information (text, visual etc) <br>-6. Request Attendee's permission for location | 1. Event <br>2. CodeManager <br>3. Organizers |
