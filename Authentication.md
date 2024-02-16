@@ -1,1 +1,1 @@
-<img src="https://github.com/CMPUT301W24T37/QuantumScan/assets/76544381/dbdfcf4c-df14-42ea-99a6-95608c52ae2e" alt="This is a crc card" width="600" height="400">
+<img src="https://github.com/CMPUT301W24T37/QuantumScan/assets/76544381/dbdfcf4c-df14-42ea-99a6-95608c52ae2e" alt="This is a crc card" width="660" height="400">
