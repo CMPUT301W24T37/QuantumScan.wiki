@@ -1,7 +1,7 @@
 Welcome to the QuantumScan wiki!
 # Project Part Deliverables
 
-This document outlines the required components for this part of the project, including product backlog, user interface mockups and storyboard sequences, object-oriented analysis.
+This document outlines the required components for the project.
 
 <!---
 ## Product Backlog
@@ -46,6 +46,15 @@ Below are the diagrams and storyboard sequences for the application's user inter
 | HelperClass | - Assist with processing | ExampleClass |
 
 *Initial object-oriented analysis focusing on key anticipated classes, their responsibilities, and collaborators.*
+
+## Object-Oriented Design
+
+- **Documentation**: Use UML class diagrams to document your object-oriented design, including key attributes and methods. Clarify with notes as necessary.
+- **Evolution**: Expect the diagrams to evolve.
+
+## Planning (Meeting records)
+
+- **Part3**: The Meeting record of Part3
 
 ## Tool Use
 
