@@ -54,7 +54,7 @@ Below are the diagrams and storyboard sequences for the application's user inter
 
 ## Planning (Meeting records)
 
-- **Part3**: The Meeting record of Part3
+- **[Part3](https://github.com/CMPUT301W24T37/QuantumScan/wiki/Meeting-Record-Part3)**: The Meeting record of Part3
 
 ## Tool Use
 
