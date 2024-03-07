@@ -47,7 +47,7 @@ Below are the diagrams and storyboard sequences for the application's user inter
 
 *Initial object-oriented analysis focusing on key anticipated classes, their responsibilities, and collaborators.*
 
-## Object-Oriented Design
+## [Object-Oriented Design](https://github.com/CMPUT301W24T37/QuantumScan/wiki/Object%E2%80%90Oriented-Design)
 
 - **Documentation**: Use UML class diagrams to document your object-oriented design, including key attributes and methods. Clarify with notes as necessary.
 - **Evolution**: Expect the diagrams to evolve.
