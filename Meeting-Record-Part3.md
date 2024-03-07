@@ -50,3 +50,6 @@ This document outlines what team have discussed in our recent meetings.
 - **Date**: Mar, 3rd
   - Removed user stories 03.03.X
   - Moved check-in USs (US 01.02.01, US 01.01.02 and US 02.01.01) and relative functions to part4
+- **Date**: Mar, 6th
+  - Moved Admin USs (US 04.X.X) to part4 since we are running out of time and the missing event list implementation
+  - We are missing UserList and EventList implementations in the current code, planning: add those in part4
