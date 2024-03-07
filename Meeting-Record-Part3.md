@@ -23,15 +23,13 @@ This document outlines what team have discussed in our recent meetings.
 
 ### David
   - Front-end
-  - Singly carrying our team in terms of front-end development
   - UI design
   - Overall front-end implementation
 
 ### Haokai
-- **Role**: Front-end
-- **Contributions**:
+  - Front-end
   - User interface and experience
-- **Storyboard Sequences**:
+  - Storyboard Sequences
   - QR Code Scanner
 
 ### Kaining
