@@ -1,12 +1,12 @@
 > click the links for original png files
-# [User](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/mockups/User%20Mockup.PNG)
-![User interface mockup](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/mockups/User%20Mockup.PNG)
+# [Attendee](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/mockups/Attendee%20Mockup.png)
+![Attendee interface mockup](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/mockups/Attendee%20Mockup.png)
 
-# [Organizer](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/mockups/Organizer%20Mockup.PNG) 
-![Organizer interface mockup](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/mockups/Organizer%20Mockup.PNG)
+# [Organizer](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/mockups/Organizer%20Mockup.png) 
+![Organizer interface mockup](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/mockups/Organizer%20Mockup.png)
 
-# [Administrator](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/mockups/Administrator%20Mockup.PNG)
-![Admin interface mockup](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/mockups/Administrator%20Mockup.PNG)
+# [Administrator](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/mockups/Administrator%20Mockup.png)
+![Admin interface mockup](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/mockups/Administrator%20Mockup.png)
 
 <!--[[https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/interface_mockups/attendee/attendee_5.png]]-->
 <!-- and Storyboard Sequences -->
