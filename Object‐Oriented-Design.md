@@ -1,3 +1,3 @@
-# [UML](https://github.com/CMPUT301W24T37/QuantumScan/blob/479f031df6d62ab231c0d237c173d1be9962cdb4/res/UML/image.svg)
+# [UML](https://github.com/CMPUT301W24T37/QuantumScan/blob/f0ac989257611788ff37a4d63ada6e032bb17034/res/UML/UML.svg)
 
-<img src="https://github.com/CMPUT301W24T37/QuantumScan/blob/479f031df6d62ab231c0d237c173d1be9962cdb4/res/UML/image.svg" alt="This is the image of UML." style="background-color: white;" width="1000" height="650" style="background-color: white;">
+<img src="https://github.com/CMPUT301W24T37/QuantumScan/blob/f0ac989257611788ff37a4d63ada6e032bb17034/res/UML/UML.svg" alt="This is the image of UML." style="background-color: white;" width="1000" height="650" style="background-color: white;">
