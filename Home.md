@@ -3,6 +3,10 @@ Welcome to the QuantumScan wiki!
 
 This document outlines the required components for the project.
 
+## [Code Documentation](https://github.com/CMPUT301W24T37/QuantumScan/tree/main/doc/javadoc)
+
+Javadoc interface documentation for the model classes and their public methods.
+
 <!---
 ## Product Backlog
 -->
