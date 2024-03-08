@@ -1,4 +1,5 @@
-> click the links for original png files
+> click the links for original png files  
+> Last updated: Mar 7th, 2024
 # [Attendee](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/mockups/Attendee%20Mockup.png)
 ![Attendee interface mockup](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/mockups/Attendee%20Mockup.png)
 
