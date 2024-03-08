@@ -56,9 +56,9 @@ Below are the diagrams and storyboard sequences for the application's user inter
 - **Documentation**: Use UML class diagrams to document your object-oriented design, including key attributes and methods. Clarify with notes as necessary.
 - **Evolution**: Expect the diagrams to evolve.
 
-## Planning (Meeting records)
+## Sprint Planning and Reviews (and Meeting records)
 
-- **[Part3](https://github.com/CMPUT301W24T37/QuantumScan/wiki/Meeting-Record-Part3)**: The Meeting record of Part3
+- **[Sprint Planning and Reviews](https://github.com/CMPUT301W24T37/QuantumScan/wiki/Sprint-Planning-and-Reviews)**: (Including The Meeting records)
 
 ## Tool Use
 
