@@ -9,12 +9,14 @@ This document outlines what team have discussed in our recent meetings.
   - Implement Event, User, and Organizer models
   - Design the back-end structure
   - Maintain and update the product backlog
+  - Make AndroidTests and UnitTests
+  - Write and generate Javadoc for back-end models (javadoc at /doc/javadoc)
 
 ### Zhiyang
   - Design the structure of the Firebase database
   - Collaborate with Wei to implement the Firebase database
   - Focus on QR code implementation and related designs
-  - Upload image (In progress 😀)
+  - Upload image 
 
 ### Wei
   - Design the structure of the Firebase database
@@ -35,13 +37,14 @@ This document outlines what team have discussed in our recent meetings.
 ### Kaining
   - Focus on the implementation of the Attendee model
   - Back-end implementation
+  - Object‐Oriented Design (OOD)
 
 ## Summary
 
 - **Austin**: To finalize the back-end structure by the next meeting.
 - **Zhiyang & Wei**: To complete the Firebase database implementation.
 - **David & Haokai**: To present initial front-end prototypes.
-- **Kaining**: To finalize the Attendee implementation details.
+- **Kaining**: To finalize the Attendee implementation details. To design OOD
 
 ## Update:
 
