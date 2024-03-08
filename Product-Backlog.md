@@ -16,25 +16,32 @@ US 01.06.01 As an organizer, I want to share a generator QR code image to other 
 US 01.07.01 As an organizer, I want to create a new event and generate a unique promotion QR code that links to the event description and event poster in the app.  
 US 01.08.01 As an organizer, I want to see on a map where users are checking in from.  
 US 01.09.01 As an organizer, I want to see how many times an attendee has checked into an event.  
+[New for Part 3] US 01.10.01 As an organizer, I want to see who is signed up to attend my event.  
+[New for Part 3] US 01.11.01 As an organizer, I want to OPTIONALLY limit the number of attendees that can sign up for an event.  
+
   
 ## Attendee  
 US 02.01.01 As an attendee, I want to quickly check into an event by scanning the provided QR code.  
-US 02.02.01 As an attendee, I want to upload a profile picture for a more personalized experience.  
-US 02.02.02 As an attendee, I want to remove profile pictures if need be.  
-US 02.02.03 As an attendee, I want to update information such as name, homepage, and contact information on my profile.  
+~~US 02.02.01 As an attendee, I want to upload a profile picture for a more personalized experience.~~  
+~~US 02.02.02 As an attendee, I want to remove profile pictures if need be.~~  
+~~US 02.02.03 As an attendee, I want to update information such as name, homepage, and contact information on my profile.~~  
 US 02.03.01 As an attendee, I want to receive push notifications with important updates from the event organizers.  
 US 02.04.01 As an attendee, I want to view event details and announcements within the app.  
 US 02.05.01 As an attendee, I want my profile picture to be deterministically generated from my profile name if I haven't uploaded a profile image yet.  
 US 02.06.01 As an attendee, I do not want to login to the app. No username, no password.  
+[New for Part 3] US 02.07.01 As an attendee, I want to sign up to attend an event from the event details (as in I promise to go).  
+[New for Part 3] US 02.08.01 As an attendee, I want to browse event posters/event details of other events.  
+[New for Part 3] US 02.09.01 As an attendee, I want to know what events I signed up for currently and in and in the future.  
+
   
 ## Both:  
 US 03.01.01 As a user, I want to upload a profile picture for a more personalized experience.  
 US 03.01.02 As a user, I want to remove profile pictures if need be.  
 US 03.01.03 As a user, I want to update information such as name, homepage, and contact information on my profile.  
 US 03.02.01 As a user, I want the option to enable or disable geolocation tracking for event verification.  
-US 03.03.01 As a user, I want to be able to sign up an account.  
-US 03.03.02 As a user, I want to be able to login in an account.  
-US 03.03.03 As a user, I want to be able to find my password back if I forget my password of the account.  
+~~US 03.03.01 As a user, I want to be able to sign up an account.~~  
+~~US 03.03.02 As a user, I want to be able to login in an account.~~  
+~~US 03.03.03 As a user, I want to be able to find my password back if I forget my password of the account.~~  
   
 ## Administrator  
 US 04.01.01 As an administrator, I want to be able to remove events.  
