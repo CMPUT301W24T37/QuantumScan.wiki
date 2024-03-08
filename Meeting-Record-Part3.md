@@ -9,7 +9,7 @@ This document outlines what team have discussed in our recent meetings.
   - Implement Event, User, and Organizer models
   - Design the back-end structure
   - Maintain and update the product backlog
-  - Make AndroidTests and UnitTests
+  - Make some AndroidTests and UnitTests
   - Write and generate Javadoc for back-end models (javadoc at /doc/javadoc)
 
 ### Zhiyang
