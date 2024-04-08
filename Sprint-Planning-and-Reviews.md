@@ -49,6 +49,32 @@
   - Moved Admin USs (US 04.X.X) to part4 since we are running out of time and the missing event list implementation
   - We are missing UserList and EventList implementations in the current code, planning: add those in part4
 
+***
+
+- **Date**: Mar, 13 Meeting with All group members/ demo with TA
+ - Final check the data structure in firestore.
+ - Contributed the tasks for final check point.
+ - Design and reconstruct the organizer class
+
+***
+
+- **Data**: Mar, 20 Meeting with TA
+ - Talking about operation of image display with TA
+ - TA gave us advise is that transfer to base64 to saved in firestore.
+
+***
+
+- **Data**: Mar, 27 Meeting with TA
+ - Report basic process of our project to TA
+
+***
+
+- **Data**: Apr, 3 Meeting with TA
+ - Double check the process of login with TA
+ - Communicated about operation of map with TA  
+
+
+
 ## Team Contributions
 
 ### Austin
