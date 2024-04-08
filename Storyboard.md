@@ -7,7 +7,7 @@
 # [Organizer](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/storyboards/Organizer%20Storyboard.png) 
 ![Organizer interface mockup](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/storyboards/Organizer%20Storyboard.png)
 
-# [Administrator](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/storyboards/Administrator%20Mockup.png)
+# [Administrator](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/storyboards/Administrator%20Storyboard.png)
 ![Admin interface mockup](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/storyboards/Administrator%20Storyboard.png)
 
 <!-- end Storyboard Sequences -->
