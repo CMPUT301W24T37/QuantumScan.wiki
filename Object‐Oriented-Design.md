@@ -1,3 +1,5 @@
-# [UML](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/UML/UML.png)
+> click the links for original png file  
+> Last update: Apr 8th, 2024
 
-<img src="https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/UML/UML.png" alt="This is the image of UML." width="1000" height="650">
+# [UML](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/UML/UML.png)
+![UML](https://github.com/CMPUT301W24T37/QuantumScan/blob/main/res/UML/UML.png)
