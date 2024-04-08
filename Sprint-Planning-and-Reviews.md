@@ -84,12 +84,19 @@
   - Maintain and update the product backlog
   - Make some AndroidTests and UnitTests
   - Write and generate Javadoc for back-end models (javadoc at /doc/javadoc)
+  - model class test and Javadoc
+  - Admin back-end 
+  - map activity 
+  - user's event page(back-end)
 
 ### Zhiyang
   - Design the structure of the Firebase database
   - Collaborate with Wei to implement the Firebase database
   - Focus on QR code implementation and related designs
-  - Upload image 
+  - Upload/ update event image (front-end/ back-end)  
+  - display event image (front-end/ back-end)  
+  - delete and edit user profile picture (front-end/ back-end) 
+  - auto generated user profile picture for default user (front-end/ back-end) 
 
 ### Wei
   - Design the structure of the Firebase database
@@ -100,13 +107,19 @@
   - Front-end
   - UI design
   - Overall front-end implementation
+  - update storyboard
+  - Admin (front-end)  
+  - organizerNotification class (back-end)
 
 ### Haokai
   - Front-end
   - User interface and experience
   - Storyboard Sequences
   - QR Code Scanner
-
+  - user's event page(front-end/ back-end)
+  - user's event receive notification page
+  - user's sign up/checkin (front-end)
+  
 ### Kaining
   - Focus on the implementation of the Attendee model
   - Back-end implementation
