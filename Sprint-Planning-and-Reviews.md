@@ -98,7 +98,7 @@
   - delete and edit user profile picture (front-end/ back-end) 
   - auto generated user profile picture for default user (front-end/ back-end) 
 
-### Wei
+### **Wei** rate of contribution(5/5)
   - Design the structure of the Firebase database
   - Mainly implement the Firebase database (with Zhiyang)
   - Develop and design the random ID generator for Event and User
